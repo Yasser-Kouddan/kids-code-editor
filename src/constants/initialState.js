@@ -1,0 +1,30 @@
+export const initialState = {
+  myName: "Your Name",
+  nameColor: "hotpink",
+  nameFontSize: 64,
+  nameFontFamily: "Arial",
+  nameTextAlign: "center",
+
+  pageBackground: "lightyellow",
+  pageFontFamily: "Arial",
+  h1Color: "hotpink",
+  bodyTextColor: "navy",
+
+  bioLine1: "I love",
+  bioInterest1: "coding",
+  bioLine2: "My favourite colour is",
+  bioFavColor: "purple",
+  bioFontSize: 22,
+  bioTextAlign: "center",
+  bioColor: "navy",
+
+  buttonText: "Click me!",
+  buttonBg: "orange",
+  buttonColor: "white",
+  buttonBorderRadius: 20,
+  buttonFontSize: 18,
+  buttonPadding: 14,
+  buttonBorderStyle: "none",
+  buttonBorderWidth: 0,
+  buttonBorderColor: "transparent",
+};
